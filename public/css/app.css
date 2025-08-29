@@ -1,0 +1,80 @@
+.container {
+    padding: 1rem;
+}
+
+/* Adjust padding for medium screens */
+@media (min-width: 600px) {
+    .container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+/* Adjust padding for large screens */
+@media (min-width: 900px) {
+    .container {
+        padding-left: 4rem;
+        padding-right: 4rem;
+    }
+}
+
+/* Adjust padding for extra-large screens */
+@media (min-width: 1200px) {
+    .container {
+        padding-left: 10rem;
+        padding-right: 10rem;
+    }
+}
+
+table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    width: 100%;
+    font-size: 14px;
+}
+
+table th {
+    padding: 12px;
+    border: 1px solid silver;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid silver;
+}
+
+table tbody tr:hover {
+    background-color: #EEEEEE;
+}
+
+button {
+    cursor: pointer;
+    height: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    font-size: 14px;
+    border-radius: 4px;
+    background-color: var(--bg-color);
+}
+
+button:hover {
+    background-color: var(--hover-color);
+}
+
+dialog {
+    padding: 0;
+    border: 2px solid var(--border);
+    border-radius: 4px;
+}
+
+input {
+    border: 1px solid gray;
+    border-radius: 4px;
+    max-width: 100%;
+    height: 40px;
+    padding-left: 16px;
+    padding-right: 16px;
+    font-size: 14px;
+}
+
